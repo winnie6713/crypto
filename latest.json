@@ -1,8 +1,8 @@
 {
   "panel": "带血筹码监测面板",
-  "generated_at": "2027-01-02T08:48:20+08:00",
-  "updated_at": "2027-01-02T07:48+07:00",
-  "updated_at_label": "2027-01-02 07:48 ICT (UTC+7) / 00:48 UTC · 北京 08:48",
+  "generated_at": "2027-01-02T20:54:53+08:00",
+  "updated_at": "2027-01-02T19:54+07:00",
+  "updated_at_label": "2027-01-02 19:54 ICT (UTC+7) / 12:54 UTC · 北京 20:54",
   "disclaimer": "研究提醒非投资建议",
   "fear_greed": {
     "value": 12,
@@ -22,9 +22,9 @@
     "extreme_fear_bump": "恐贪≤25 可将偏弱标的上调一档；不得把下跌中途反弹上调为重点研究"
   },
   "summary": {
-    "重点研究": 4,
+    "重点研究": 5,
     "观察": 0,
-    "正常": 1,
+    "正常": 0,
     "打折": 3
   },
   "assets": [
@@ -33,79 +33,79 @@
       "name_zh": "比特币",
       "ticker": "BTC",
       "type": "crypto",
-      "price": 46795.44,
-      "change_pct": -4.9,
+      "price": 46963.69,
+      "change_pct": -4.78,
       "change_window": "24h",
-      "drawdown_pct": -12.58,
+      "drawdown_pct": -12.26,
       "drawdown_basis": "≈30d high",
       "high_ref": 53527.59,
       "source": "Coinbase Exchange ticker/stats + Coinbase 30d candles",
-      "price_display": "$46,795",
+      "price_display": "$46,964",
       "gaps": [],
       "rule_inputs": {
-        "ret_5d_pct": -4.43,
+        "ret_5d_pct": -4.09,
         "low_20d": 42450,
-        "dist_above_low_20d_pct": 10.24,
-        "ma20": 47290.01,
+        "dist_above_low_20d_pct": 10.63,
+        "ma20": 47296.38,
         "above_ma20": false,
         "still_weak": true,
         "mid_downtrend_rebound": false
       },
       "status": "重点研究",
-      "note": "回撤约-12.6%（≈30d high）；24h约-4.9%；约5日约-4.4%；现价在约20日均线下方（约47290.01）；距约20日低约10.2%；判定仍偏弱；→ 重点研究。"
+      "note": "回撤约-12.3%（≈30d high）；24h约-4.8%；约5日约-4.1%；现价在约20日均线下方（约47296.38）；距约20日低约10.6%；判定仍偏弱；→ 重点研究。"
     },
     {
       "id": "ETH",
       "name_zh": "以太坊",
       "ticker": "ETH",
       "type": "crypto",
-      "price": 1533.81,
-      "change_pct": -3.69,
+      "price": 1525.5,
+      "change_pct": -5.46,
       "change_window": "24h",
-      "drawdown_pct": -7.54,
+      "drawdown_pct": -8.04,
       "drawdown_basis": "≈30d high",
       "high_ref": 1658.9,
       "source": "Coinbase Exchange ticker/stats + Coinbase 30d candles",
-      "price_display": "$1,534",
+      "price_display": "$1,526",
       "gaps": [],
       "rule_inputs": {
-        "ret_5d_pct": -2.48,
+        "ret_5d_pct": -3.01,
         "low_20d": 1302.68,
-        "dist_above_low_20d_pct": 17.74,
-        "ma20": 1520.46,
+        "dist_above_low_20d_pct": 17.1,
+        "ma20": 1520.39,
         "above_ma20": true,
         "still_weak": true,
         "mid_downtrend_rebound": false
       },
       "status": "重点研究",
-      "note": "回撤约-7.5%（≈30d high）；24h约-3.7%；约5日约-2.5%；现价在约20日均线上方（约1520.46）；距约20日低约17.7%；判定仍偏弱；→ 重点研究。"
+      "note": "回撤约-8.0%（≈30d high）；24h约-5.5%；约5日约-3.0%；现价在约20日均线上方（约1520.39）；距约20日低约17.1%；判定仍偏弱；→ 重点研究。"
     },
     {
       "id": "HYPE",
       "name_zh": "Hyperliquid",
       "ticker": "HYPE",
       "type": "crypto",
-      "price": 69.13,
-      "change_pct": -0.96,
+      "price": 67.75,
+      "change_pct": -5.43,
       "change_window": "24h",
-      "drawdown_pct": -6.37,
+      "drawdown_pct": -8.24,
       "drawdown_basis": "≈30d high",
       "high_ref": 73.83,
       "source": "Coinbase Exchange ticker/stats + Coinbase 30d candles",
-      "price_display": "$69.13",
+      "price_display": "$67.75",
       "gaps": [],
       "rule_inputs": {
-        "ret_5d_pct": 0.32,
+        "ret_5d_pct": -1.68,
         "low_20d": 59.12,
-        "dist_above_low_20d_pct": 16.93,
-        "ma20": 66.93,
+        "dist_above_low_20d_pct": 14.6,
+        "ma20": 66.88,
         "above_ma20": true,
-        "still_weak": false,
+        "still_weak": true,
         "mid_downtrend_rebound": false
       },
-      "status": "正常",
-      "ma20_ref": 66.93,
-      "note": "回撤约-6.4%（≈30d high）；24h约-1.0%；约5日约+0.3%；现价在约20日均线上方（约66.93）；距约20日低约16.9%；→ 正常。"
+      "status": "重点研究",
+      "ma20_ref": 66.88,
+      "note": "回撤约-8.2%（≈30d high）；24h约-5.4%；约5日约-1.7%；现价在约20日均线上方（约66.88）；距约20日低约14.6%；判定仍偏弱；→ 重点研究。"
     },
     {
       "id": "CIRCLE",
@@ -123,7 +123,7 @@
       "gaps": [
         "52w high and 20d structure from Yahoo historical (last 52w)",
         "2026-12-31 日K已入 Yahoo historical（收 43.89）；面板价用 Yahoo secondaryData 常规收盘 43.89；day +1.18%",
-        "抓取时美股状态 Closed（北京 01-02 08:48）"
+        "抓取时美股状态 Closed（北京 01-02 20:54）"
       ],
       "rule_inputs": {
         "ret_5d_pct": -6.26,
@@ -155,7 +155,7 @@
       "gaps": [
         "52w high and 20d structure from Yahoo historical (last 52w)",
         "2026-12-31 日K已入 Yahoo historical（收 662.52）；面板价用 Yahoo secondaryData 常规收盘 662.52；day -1.06%",
-        "抓取时美股状态 Closed（北京 01-02 08:48）"
+        "抓取时美股状态 Closed（北京 01-02 20:54）"
       ],
       "rule_inputs": {
         "ret_5d_pct": -2.18,
@@ -172,7 +172,7 @@
     }
   ],
   "data_gaps": [
-    "CRCL/QQQ：抓取时为北京 01-02 08:48（美股 After-Hours/周末 Closed）；分类优先用 Nasdaq secondaryData 常规收盘，盘后价仅作参考不计入分类",
+    "CRCL/QQQ：抓取时为北京 01-02 20:54（美股 After-Hours/周末 Closed）；分类优先用 Nasdaq secondaryData 常规收盘，盘后价仅作参考不计入分类",
     "CRCL/QQQ 52周高取 Nasdaq 52周区间高与近52周日K高点的较大值",
     "BTC/ETH/HYPE 现价与24h取自 Coinbase ticker/stats；约30日高与约5日/20日结构取自 Coinbase 日K",
     "约5日收益、约20日低与约20日均线用日K近似（股票按交易日），供状态规则使用",
@@ -185,8 +185,8 @@
       "ticker": "BTC",
       "title": "BTC",
       "status": "重点研究",
-      "bull": "比特币：宏观流动性与风险偏好主锚。相对高点回撤约-12.6%；若下跌主要来自情绪而非业务/网络破坏，可对照公开数据核验。现价约$46,795，约20日低约42450.00。",
-      "bear": "近约5日约-4.4%、约20日均线下方（约47290.01），24h约-4.9%；距约20日低约10.2%。下行风险未必结束。",
+      "bull": "比特币：宏观流动性与风险偏好主锚。相对高点回撤约-12.3%；若下跌主要来自情绪而非业务/网络破坏，可对照公开数据核验。现价约$46,964，约20日低约42450.00。",
+      "bear": "近约5日约-4.1%、约20日均线下方（约47296.38），24h约-4.8%；距约20日低约10.6%。下行风险未必结束。",
       "upside": "若情绪与基本面同步修复，存在从回撤区间修复的空间；不编目标价。",
       "downside": "若继续跌破约20日低（约42450.00）或加速下行，弱势加深；需按个人风险预算设边界。",
       "time": "企稳或再探底常以数日到数周计；催化看宏观、监管与各自基本面节点。",
@@ -198,10 +198,23 @@
       "ticker": "ETH",
       "title": "ETH",
       "status": "重点研究",
-      "bull": "以太坊：L1/质押与应用层叙事。相对高点回撤约-7.5%；若下跌主要来自情绪而非业务/网络破坏，可对照公开数据核验。现价约$1,534，约20日低约1302.68。",
-      "bear": "近约5日约-2.5%、约20日均线上方（约1520.46），24h约-3.7%；距约20日低约17.7%。下行风险未必结束。",
+      "bull": "以太坊：L1/质押与应用层叙事。相对高点回撤约-8.0%；若下跌主要来自情绪而非业务/网络破坏，可对照公开数据核验。现价约$1,526，约20日低约1302.68。",
+      "bear": "近约5日约-3.0%、约20日均线上方（约1520.39），24h约-5.5%；距约20日低约17.1%。下行风险未必结束。",
       "upside": "若情绪与基本面同步修复，存在从回撤区间修复的空间；不编目标价。",
       "downside": "若继续跌破约20日低（约1302.68）或加速下行，弱势加深；需按个人风险预算设边界。",
+      "time": "企稳或再探底常以数日到数周计；催化看宏观、监管与各自基本面节点。",
+      "volatility": "加密资产波动通常高于美股宽基；个股/主题股波动常高于 QQQ。",
+      "shock_or_fundamental": "待核：短期冲击还是基本面恶化（需对照公告与宏观/链上数据）。当前按规则为重点研究；仍偏弱。"
+    },
+    {
+      "id": "HYPE",
+      "ticker": "HYPE",
+      "title": "HYPE",
+      "status": "重点研究",
+      "bull": "Hyperliquid：永续DEX与链上交易量叙事。相对高点回撤约-8.2%；若下跌主要来自情绪而非业务/网络破坏，可对照公开数据核验。现价约$67.75，约20日低约59.12。",
+      "bear": "近约5日约-1.7%、约20日均线上方（约66.88），24h约-5.4%；距约20日低约14.6%。下行风险未必结束。",
+      "upside": "若情绪与基本面同步修复，存在从回撤区间修复的空间；不编目标价。",
+      "downside": "若继续跌破约20日低（约59.12）或加速下行，弱势加深；需按个人风险预算设边界。",
       "time": "企稳或再探底常以数日到数周计；催化看宏观、监管与各自基本面节点。",
       "volatility": "加密资产波动通常高于美股宽基；个股/主题股波动常高于 QQQ。",
       "shock_or_fundamental": "待核：短期冲击还是基本面恶化（需对照公告与宏观/链上数据）。当前按规则为重点研究；仍偏弱。"
